@@ -1,0 +1,24 @@
+# VS Code personal settings
+.vscode/
+
+# temporary backup
+backup/
+
+# Java / Maven build output
+target/
+*.class
+
+# OS files
+Thumbs.db
+.DS_Store
+
+.settings/
+.classpath
+.project
+bin/
+.metadata/
+.dbconn
+
+# Sensitive files
+src/main/webapp/dbconn.jsp
+src/main/webapp/order/processPaymentSuccess.jsp
